@@ -1,0 +1,23 @@
+[
+    {
+        "source": "demo",
+        "title": "Good experience",
+        "review": "I love using this app, it’s fast and simple!",
+        "date": "2024-07-10",
+        "sentiment": "positive"
+    },
+    {
+        "source": "demo",
+        "title": "Terrible service",
+        "review": "Support team was rude and unhelpful. Worst experience ever.",
+        "date": "2024-08-12",
+        "sentiment": "negative"
+    },
+    {
+        "source": "demo",
+        "title": "Okay overall",
+        "review": "App is decent, but the UI could be better.",
+        "date": "2024-09-05",
+        "sentiment": "positive"
+    }
+]
